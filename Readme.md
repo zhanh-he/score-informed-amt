@@ -98,10 +98,17 @@ python pytorch/inference.py \
   --overrides model.type=hpt model.pretrained_checkpoint=/path/to/checkpoint.pth
 ```
 
-## Contact and Acknowledgment
-Due to the large size of pretrained model, you can contact us via email to obtain these ckpt files. Contact: zhanh.he.uwa@gmail.com
-Note: large benchmark checkpoints were removed from this repo to save GitHub space; see [`benchmarks/README.md`](./benchmarks/README.md) for removed paths and re-download instructions.
+## Citation and Acknowledgment
+We release this work under CC BY 4.0 license. If you find our work or this repository useful for your research, please consider citing our paper. **NOTE:** To save GitHub space, only a best model checkpoint is kept for inference. See [`benchmarks/README.md`](./benchmarks/README.md) of model paths, and for benchmark checkpoints, feel free to contact zhanh.he.uwa@gmail.com
 
-Acknowledgment: 
-- We thank Hyon Kim et al. (ISMIR 2024, FiLM-UNet) for sharing their code and pretrained checkpoints!
-- We thank Yujia Yan et al. (ISMIR 2024, Transkun v2) for open-source their code and pretrained checkpoints!
+```bibtex
+@inproceedings{he2026score,
+  author = {Zhanhong He and Roberto Togneri and David Huang},
+  title = {Score-Informed Transformer for Refining MIDI Velocity in Automatic Music Transcription},
+  booktitle = {Proceedings of the Sound and Music Computing Conference (SMC)},
+  year = {2026},
+  url = {https://arxiv.org/abs/2508.07757}
+}
+```
+
+**Acknowledgment:** Big thanks to Hyon Kim et al. (ISMIR 2024, FiLM-UNet) for sharing their code & model checkpoints, and Yujia Yan et al. (ISMIR 2024, Transkun v2) for open-source their code & model checkpoints.
